@@ -19,17 +19,24 @@
 ## 📦 快速启动
 
 ```bash
-# 1. 创建虚拟环境
+# 1. 克隆仓库
+git clone https://github.com/xiaohe9/observable-agent-platform.git
+cd observable-agent-platform
+
+# 2. 创建虚拟环境
 python -m venv venv
+# Windows:
 venv\Scripts\activate
+# Mac/Linux:
+# source venv/bin/activate
 
-# 2. 安装依赖
-pip install flask
+# 3. 安装依赖
+pip install -r requirements.txt
 
-# 3. 启动服务
+# 4. 启动服务
 python app.py
 
-# 4. 浏览器打开 http://127.0.0.1:5000
+# 5. 浏览器打开 http://127.0.0.1:5000
 
 
 🎯 演示场景
